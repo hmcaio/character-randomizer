@@ -400,6 +400,15 @@
         "faction": "Covenant of Dayat"
       },
       {
+        "id": "Robin",
+        "name": "Robin",
+        "img": "/character-images/zzz/Agent_Robin_Icon.png",
+        "rank": "S",
+        "attribute": "Ether",
+        "specialty": "Defense",
+        "faction": "Unknown Realm"
+      },
+      {
         "id": "Roxy Ifrita Pryce",
         "name": "Roxy Ifrita Pryce",
         "img": "/character-images/zzz/Agent_Roxy_Ifrita_Pryce_Icon.png",
@@ -479,6 +488,15 @@
         "attribute": "Physical",
         "specialty": "Rupture",
         "faction": "Cunning Hares"
+      },
+      {
+        "id": "Sunbringer",
+        "name": "Sunbringer",
+        "img": "/character-images/zzz/Agent_Sunbringer_Icon.png",
+        "rank": "S",
+        "attribute": "Genesis Flare",
+        "specialty": "Armorer",
+        "faction": "Roscaelifer"
       },
       {
         "id": "Sunna",
